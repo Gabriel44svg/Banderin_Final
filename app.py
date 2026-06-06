@@ -34,7 +34,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown('<div class="retro-title"> Redes de Optimización CDMX</div>', unsafe_allow_html=True)
-st.markdown('<div class="retro-text">Desarrollado por: Christian Gabriel Villafuerte Aguilar y Esteban Blake</div><br>', unsafe_allow_html=True)
+st.markdown('<div class="retro-text">Desarrollado por: Christian Gabriel Villafuerte Aguilar y Esteban Gonzalez</div><br>', unsafe_allow_html=True)
 
 # ==========================================
 # 2. Definición de la Red Base
@@ -338,4 +338,4 @@ with st.expander("3. Interpretación, Conclusiones y Referencias", expanded=Fals
     ### Referencias
     * Taha, H. A. (2017). *Investigación de operaciones* (10.a ed.). Pearson Educación.
     * Apuntes del curso: *Mundo 3 Programación Entera*, Técnicas de Solución y Planteamiento Binario (Problema de Cobertura de Conjuntos).
-    """)
+    """)    
